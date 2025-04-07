@@ -9,7 +9,7 @@
 # Razvoj ugradbenih sustava ak.god 2024./2025
 ## Tehničko veleučilište u Zagrebu
 
-# Prekid sustava sa očitanjem vlažnosti i temperature zraka
+# Upravljanje potrošnjom energije mikrokontrolera korištenjem Sleep moda
 
 ##### Tim: Mario Šrajbek
 
